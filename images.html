@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <link rel="stylesheet" href="images.css">
+</head>
+
+<body>
+
+    <!-- WEBSITE BUTTON -->
+    <a href="services.html" class="website-btn">← BACK TO WEBSITE</a>
+
+    <!-- MAIN SERVICES -->
+    <section id="main">
+
+        <h1>OUR <span>SERVICES</span></h1>
+        <h5> Knights Audio Lights and Sounds</h5>
+
+        <div class="container">
+
+            <div class="box">
+                <img src="picture 2.jpg">
+                <h2>Sound System</h2>
+            </div>
+
+            <div class="box">
+                <img src="picture 3.jpg">
+                <h2>Sound Setup</h2>
+            </div>
+
+            <div class="box">
+                <img src="picture 4.jpg">
+                <h2>Sound System</h2>
+            </div>
+
+            <div class="box">
+                <img src="picture 5.jpg">
+                <h2>Sound system</h2>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- DETAILS -->
+
+
+
+    <script>
+
+
+        function openService(type) {
+
+            let service = data[type];
+
+            document.getElementById("main").style.display = "none";
+            document.getElementById("details").style.display = "block";
+
+            document.getElementById("title").innerHTML = service.title;
+            document.getElementById("description").innerHTML = service.description;
+
+            let output = "";
+
+            service.images.forEach(function (item) {
+
+                output += `
+            <div class="box">
+                <img src="${item[0]}" alt="${item[1]}">
+                <h2>${item[1]}</h2>
+                <p>${item[2]}</p>
+            </div>
+        `;
+
+            });
+
+            document.getElementById("pictures").innerHTML = output;
+
+            window.scrollTo(0, 0);
+        }
+
+        function goBack() {
+
+            document.getElementById("details").style.display = "none";
+            document.getElementById("main").style.display = "block";
+
+            window.scrollTo(0, 0);
+        }
+
+    </script>
+
+</body>
+
+</html>

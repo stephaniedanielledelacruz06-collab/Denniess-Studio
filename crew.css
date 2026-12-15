@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url(backiii.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: black;
+    border-bottom: 3px solid #00bfff;
+}
+
+header h2 {
+    color: #00bfff;
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #00bfff;
+    padding: 12px 22px;
+    border: 2px solid #00bfff;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header h2 span {
+    color: #00d9ff;
+}
+
+nav a:hover,
+nav a.active {
+    background: #00bfff;
+    color: black;
+    box-shadow: 0 0 15px #00bfff;
+}
+
+/* CREW SECTION */
+
+.crew {
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.crew h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #00bfff;
+}
+
+
+
+.subtitle {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 50px;
+    font-size: 34px;
+}
+
+/* CATEGORY */
+
+.category {
+    color: #00bfff;
+    font-size: 28px;
+    margin: 35px 0 25px;
+}
+
+/* OWNER */
+
+.owner-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+/* OPERATORS */
+
+.crew-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* CREW CARDS */
+
+.crew-card {
+    width: 220px;
+    padding: 20px;
+    background: #111;
+    border: 2px solid #00bfff;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.crew-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #00bfff;
+}
+
+/* MEMBER PICTURES */
+
+.crew-card img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #00bfff;
+    margin-bottom: 15px;
+}
+
+.crew-card h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.crew-card p {
+    color: #00bfff;
+    font-size: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: black;
+    border-top: 2px solid #00bfff;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+
+    .crew h1 {
+        font-size: 35px;
+    }
+
+    .crew-container {
+        gap: 15px;
+    }
+
+    .crew-card {
+        width: 100%;
+        max-width: 280px;
+    }
+}
